@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: `${profile.shortName} — ${profile.title}`,
   description: profile.intro,
   authors: [{ name: profile.name }],
-  keywords: ["Frontend Developer", "React", "Next.js", "TypeScript", "Riyadh", "Saudi Arabia", profile.name],
+  keywords: ["Frontend Engineer", "Frontend Developer", "React", "Next.js", "TypeScript", "Riyadh", "Saudi Arabia", profile.name],
   openGraph: {
     type: "profile",
     title: `${profile.shortName} — ${profile.title}`,
